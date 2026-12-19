@@ -1,0 +1,16 @@
+bin/
+obj/
+out/
+artifacts/
+.vs/
+.idea/
+*.user
+*.suo
+*.pdb
+*.etl
+*.csv
+*.log
+*.dmp
+*.zip
+test*.txt
+preview.png
